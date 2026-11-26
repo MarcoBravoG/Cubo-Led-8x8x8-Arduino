@@ -59,3 +59,8 @@ visita nuestra pagina web www.electromark.org
 diagrama  pcb https://easyeda.com/editor#id=!11430e6a52d247dca5d9a42109653225
 
 videp guia https://www.youtube.com/watch?v=LA5ZYo4vZzg&ab_channel=JadsaTech
+
+
+
+link paso a paso
+https://www.instructables.com/Led-Cube-8x8x8/
